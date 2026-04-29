@@ -1,0 +1,117 @@
+{
+  "year": {
+    "labels": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "data": [
+      6266373.0,
+      4067253.0,
+      763210.0
+    ]
+  },
+  "month": {
+    "labels": [
+      " Abril ",
+      " Agosto ",
+      " Diciembre ",
+      " Enero ",
+      " Enero_25 ",
+      " Febrero ",
+      " Febrero_25 ",
+      " Julio ",
+      " Junio ",
+      " Marzo ",
+      " Mayo ",
+      " Noviembre ",
+      " Octubre ",
+      " Septiembre ",
+      "Marzo_25"
+    ],
+    "data": [
+      1038551.0,
+      360129.0,
+      421795.0,
+      1185946.0,
+      170783.0,
+      1847637.0,
+      319587.0,
+      734039.0,
+      1210128.0,
+      921826.0,
+      1358660.0,
+      325165.0,
+      703634.0,
+      226116.0,
+      272840.0
+    ]
+  },
+  "anunciante": {
+    "labels": [
+      "PORSCHE COLOMBIA SAS",
+      " PORSCHE COLOMBIA SAS ",
+      "VAS COLOMBIA SA"
+    ],
+    "data": [
+      10636459.0,
+      458521.0,
+      1856.0
+    ]
+  },
+  "cadena": {
+    "labels": [
+      "  ",
+      "CANAL CARACOL",
+      " CANAL CARACOL ",
+      "CARACOL",
+      " CARACOL "
+    ],
+    "data": [
+      1487003.0,
+      1250287.0,
+      1227388.0,
+      1031506.0,
+      901562.0
+    ]
+  },
+  "region": {
+    "labels": [
+      " NACIONAL ",
+      "NACIONAL",
+      "CENTRO",
+      " ANTIOQUIA ",
+      "ANTIOQUIA"
+    ],
+    "data": [
+      3307640.0,
+      2846223.0,
+      1752204.0,
+      729477.0,
+      644865.0
+    ]
+  },
+  "ins_inv": {
+    "labels": [
+      "UTILITY",
+      "SMALL",
+      "MULTIPRODUCTO",
+      "LOWER MEDIUM",
+      " UTILITY "
+    ],
+    "inversion": [
+      6716826.0,
+      2024938.0,
+      1428927.0,
+      335489.0,
+      269529.0
+    ],
+    "insercion": [
+      6430,
+      1638,
+      1182,
+      401,
+      245
+    ]
+  }
+}
